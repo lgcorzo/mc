@@ -21,7 +21,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0
 	github.com/jedib0t/go-pretty/v6 v6.6.7
 	github.com/juju/ratelimit v1.0.2
-	github.com/klauspost/compress v1.20.1
+	github.com/klauspost/compress v1.20.2
 	github.com/lgcorzo/cli v1.24.2-lgcorzo.1
 	github.com/lgcorzo/colorjson v1.0.8-lgcorzo.1
 	github.com/lgcorzo/filepath v1.0.0-lgcorzo.1
