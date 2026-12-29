@@ -1,5 +1,5 @@
 # Stage 1: Hermetic source build
-FROM golang:1.26-alpine AS build
+FROM golang:1.27-alpine AS build
 
 LABEL maintainer="Luis Corzo <lgcorzo@phdata.internal>"
 
