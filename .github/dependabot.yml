@@ -1,17 +1,41 @@
 version: 2
 updates:
-  - package-ecosystem: "gomod"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 5
-  - package-ecosystem: "docker"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 5
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 5
+- package-ecosystem: gomod
+  directory: /
+  schedule:
+    interval: weekly
+    day: wednesday
+    time: "04:00"
+    timezone: UTC
+  open-pull-requests-limit: 2
+  groups:
+    gomod-minor-and-patch:
+      patterns:
+      - '*'
+      update-types:
+      - minor
+      - patch
+- package-ecosystem: docker
+  directory: /
+  schedule:
+    interval: weekly
+    day: wednesday
+    time: "04:00"
+    timezone: UTC
+  open-pull-requests-limit: 2
+  groups:
+    docker-updates:
+      patterns:
+      - '*'
+- package-ecosystem: github-actions
+  directory: /
+  schedule:
+    interval: weekly
+    day: wednesday
+    time: "04:00"
+    timezone: UTC
+  open-pull-requests-limit: 2
+  groups:
+    github-actions:
+      patterns:
+      - '*'
