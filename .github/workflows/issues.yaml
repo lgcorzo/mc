@@ -18,7 +18,7 @@ jobs:
     steps:
       - name: Add issue to project board
         if: env.PROJECT_URL != ''
-        uses: actions/add-to-project@v1
+        uses: actions/add-to-project@v2
         env:
           PROJECT_URL: ${{ vars.PROJECT_URL }}
         with:
