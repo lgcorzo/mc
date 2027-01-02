@@ -30,7 +30,7 @@ require (
 	github.com/lgcorzo/pkg/v3 v3.1.3-lgcorzo.1
 	github.com/lgcorzo/selfupdate v0.6.0-lgcorzo.1
 	github.com/mattn/go-ieproxy v0.0.12
-	github.com/mattn/go-isatty v0.0.20
+	github.com/mattn/go-isatty v0.0.24
 	github.com/mitchellh/go-homedir v1.1.0
 	github.com/muesli/reflow v0.3.0
 	github.com/muesli/termenv v0.16.0
