@@ -20,7 +20,7 @@ ENV CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH}
 RUN go build -v -trimpath -ldflags="-s -w" -o /go/bin/mc .
 
 # Stage 2: Minimal sovereign runtime image
-FROM alpine:3.20
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates tzdata
 
