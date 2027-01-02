@@ -14,7 +14,7 @@ Maintained fork of [minio/mc](https://github.com/minio/mc) (archived upstream). 
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, MinIO Client (mc) Unix-like CLI used inside Dark Gravity CI/CD pipelines and Kubernetes Jobs to manage buckets, mirror datasets, and verify S3 permissions.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, MinIO Client (mc) Unix-like CLI used inside Dark Gravity CI/CD pipelines and Kubernetes Jobs to manage buckets, mirror datasets, and verify S3 permissions.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
