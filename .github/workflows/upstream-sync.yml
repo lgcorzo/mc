@@ -41,7 +41,7 @@ jobs:
           git push origin "${TARGET_BRANCH}" --force --tags
 
       - name: Create or Update Pull Request
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: sync/upstream-master
